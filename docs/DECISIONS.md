@@ -44,3 +44,7 @@ Superseded: any manual strike, dodge, aiming sticks, combo button, combat report
 **D27 — Approved by owner (19:04 MST):** all 300 character render prompts must request one modeling reference sheet with corner face portrait, full-body front, true side and back views and exact character name. Keep views matched in proportion, clothing, equipment and appearance. No new art generation authorized.
 
 **D28 — Approved by owner (19:05 MST):** every character reference sheet is a full painterly AAA game-character design, with modelable orthographic consistency, detailed materials and expressive portraits.
+
+## December 30, 2026
+
+George authorized construction in the documented milestone order. Character sheets are in progress. No release or build automation requested.

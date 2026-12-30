@@ -7,7 +7,7 @@
 **Version:** 1.0 design baseline · December 29, 2026  
 **Developer:** Purdy Design  
 **Engine:** Godot 4.5  
-**Status:** Fresh-start specification; implementation requires owner authorization.
+**Status:** Construction authorized December 30, 2026. Follow the technical milestone gates.
 
 ![Infernal Gothic](art/infernal-gothic-logo.png)
 
