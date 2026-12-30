@@ -17,7 +17,7 @@ The owner wants increasingly unusual archetypes in later DLCs. Start with recogn
 
 [Download/edit the complete roster index CSV](CHARACTER_ROSTER_INDEX.csv)
 
-Use the established combat contract: movement is the only continuous control. Powers and companion attacks are automatic. Unlock requirements are design proposals; avoid making every character freely available on install or claiming 400 unlocks are implemented. At least one starter must be available; owner determines initial unlocks and release pricing.
+Use the established combat contract: movement is the only continuous control. Powers and companion attacks are automatic. Character collection and signature abilities are a primary progression reward. Under the latest owner decision, nonstarter characters are found and rescued inside levels, or optionally obtained by direct in-app purchase. Some rescues should be exceptionally difficult to discover. Earlier roster unlock proposals are candidate encounter eligibility, clues and rescue prerequisites, not substitutes for the rescue loop. See [character rescue and direct unlocks](CHARACTER_RESCUE_AND_UNLOCKS.md). At least one starter must be available; owner determines starter selection and release pricing.
 
 Naming validation: the complete full-name index has 400 distinct entries. Public-source collision screening is maintained in [NAME_SCREENING.md](NAME_SCREENING.md). No web check can guarantee exclusivity across every unpublished work or establish trademark clearance; final names subject to review.
 

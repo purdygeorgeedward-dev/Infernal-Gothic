@@ -46,3 +46,15 @@ Use existing platform access honestly. Emulator rendering or headless logic cann
 | MIS-01 | Selected item/hostage/capture objectives | Proximity-state validation; no mandatory active combat input; shared award once |
 | PET-01 | Defensive hover vs distant pursuit | Actual distinct companion targeting, orbit/pursuit/return behavior and authoritative damage |
 | VFX-01 | Alpha-channel effects with dense combat | Compare approved references; no alpha rectangles, clipping or severe overdraw; Android performance |
+
+## Character rescue and collection acceptance
+
+| ID | Check | Required evidence |
+|---|---|---|
+| RES-01 | Cage release/stranded pickup and movement-only extraction | Correct survivor unlocked after extraction; incomplete/failed rescue does not unlock. |
+| RES-02 | Hidden/rare encounters in procedural and authored levels | Valid seeded placement, reachable route and marker validation; no duplicate/reset on streaming or rotation. |
+| RES-03 | Persistent collection and distinctive ability | Save/reopen retains character; selecting them activates their actual signature power; duplicate award ignored. |
+| RES-04 | Co-op rescue | Authoritative world, escort handoff/reconnect and agreed participant credit; no duplicate grants. |
+| RES-05 | Optional direct unlock | Verified entitlement, cancellation/restore and duplicate-ownership handling; offline rescue remains available. Platform testing only after commerce implementation authorization. |
+
+See [character rescue and direct unlocks](CHARACTER_RESCUE_AND_UNLOCKS.md).

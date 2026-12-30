@@ -12,7 +12,7 @@ Survive alone or with friends. Move, collect experience, discover powerful weapo
 
 - **Movement-only combat.** Drag anywhere on the screen to move; weapons, spells and companions attack automatically. Play in portrait or landscape and rotate during a run without losing progress.
 - **Endless gothic worlds.** Elaborately designed premade 3D chunks create procedural environments with distinctive architecture, materials, creatures and atmosphere. A built-in modular level designer lets players assemble their own layouts.
-- **A vast cast.** Fifty distinct survivors in the base game, with seven proposed 50-character expansions for a total of 400 unlockable characters. Each has a personality, silhouette and automatic signature power.
+- **A vast cast.** Fifty distinct survivors in the base game, with seven proposed 50-character expansions for a total of 400 unlockable characters. Each has a personality, silhouette and automatic signature power. Find imprisoned or stranded survivors, rescue them and bring them to safety to unlock them; some are especially difficult to discover. Optional direct character purchases offer an alternative.
 - **Authentic Tarot.** A skeletal hand presents a draw from the traditional deck, using the approved gold-on-black artwork to grant a bonus before the level begins.
 - **Monsters, missions and familiars.** End-of-level bosses, selected special objectives, protective and pursuing animal companions, and evolving weapons and magic items.
 - **Cooperative multiplayer.** Play with friends using supported Epic Online Services features, including voice and in-game text chat.
@@ -29,7 +29,7 @@ Further graphics will use owner-approved character and level concepts. The suppl
 ## Explore the design
 
 - [Game design](GAME_DESIGN.md) · [Why Vampire Survivors works](docs/WHY_VAMPIRE_SURVIVORS_WORKS.md) · [Ten improvements](docs/IMPROVEMENTS.md)
-- [400-character roster](docs/CHARACTER_ROSTER_BIBLE.md) · [Render prompts](docs/render-prompts/README.md) · [80 proposed levels](docs/LEVEL_CATALOG.md) · [Bosses, missions and companions](docs/BOSSES_MISSIONS_COMPANIONS.md)
+- [400-character roster](docs/CHARACTER_ROSTER_BIBLE.md) · [Render prompts](docs/render-prompts/README.md) · [80 proposed levels](docs/LEVEL_CATALOG.md) · [Bosses, missions and companions](docs/BOSSES_MISSIONS_COMPANIONS.md) · [Character rescue and collection](docs/CHARACTER_RESCUE_AND_UNLOCKS.md)
 - [Modular level designer](docs/LEVEL_EDITOR.md) · [Environment components](docs/ENVIRONMENT_COMPONENTS.md) · [Textures](docs/TEXTURE_LIBRARY.md) · [Icons](docs/ICON_CATALOG.md) · [Effects and audio](docs/VFX_AND_AUDIO.md) · [Real Tarot](docs/TAROT.md)
 - [Technical architecture](TECHNICAL_ARCHITECTURE.md) · [EOS notes](docs/NETWORK_NOTES.md)
 - [Mandatory development rules](AGENTS.md) · [Contribution workflow](CONTRIBUTING.md) · [Decision register](docs/DECISIONS.md) · [Test plan](docs/TEST_PLAN.md) · [Developer log](docs/DEVELOPER_LOG.md)

@@ -56,3 +56,9 @@ Player characters receive the highest per-model polygon budgets. Preserve silhou
 ## D29 — December 30, 2026
 
 George requested two additional expansions devoted to dragons and drow. This extends D20–D21 to seven expansions and 400 concepts at the existing 50 per release. DLC 6 and 7 titles, levels, characters and unlocks are proposals. Drow have onyx-black skin, red eyes and white hair. D23, D27 and D28 apply to both batches.
+
+**D30 — Approved by owner (December 30, 15:50 MST):** Unlock characters by rescuing them from levels: find a cage or stranded character, release/collect them, and bring them back out. Preserve movement-only combat.
+
+**D31 — Approved by owner (December 30, 15:51 MST):** Optional in-app purchases can obtain characters instead of grinding through levels to find them. No specific price or commerce deployment approved.
+
+**D32 — Approved by owner (December 30, 15:51–15:52 MST):** Some characters should be particularly hard to find. Collecting characters and their special abilities is part of the fun. [Character collection, rescue and direct unlocks](CHARACTER_RESCUE_AND_UNLOCKS.md) records the current progression specification; earlier roster conditions are provisional rescue prerequisites.

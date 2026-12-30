@@ -17,7 +17,7 @@ Some levels introduce mission goals in addition to survival. Decide whether each
 | Mission type | Interaction model | Acceptance |
 |---|---|---|
 | Find a specific item | Item located in a valid authored chunk or generated landmark. Pickup via movement/proximity; distinctive world indicator when appropriate. | Exactly one claim, valid navigable placement, no duplicate on reload or stream. |
-| Release a hostage | Reach approved hostage location, defeat threats or obtain needed key; proximity resolves liberation. | Visible target, rescue state once, escort or release completion rule clear. |
+| Release a hostage / unlock a playable survivor | Reach the captive or stranded survivor, open cage or collect by proximity, then escort or carry/drag to a safe extraction point. | Successful extraction awards the correct permanent playable-character unlock once; no new mandatory control. See [character rescue](CHARACTER_RESCUE_AND_UNLOCKS.md). |
 | Capture a creature | Mark specific enemy as capture target; proximity or agreed nonlethal capture condition after automatic combat. | No manual capture button, accidental defeat rule explicit; owner chooses outcome. |
 | Optional discoveries | Reach specific nooks/altars/rooms, locate a hidden relic or identify a landmark. | Repeatable valid map placement; rewards recorded once. |
 

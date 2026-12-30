@@ -438,3 +438,6 @@ Read the matching Godot 4.5 API pages before implementing each module:
 
 **Foundation first. Gameplay proven before content expansion.**
 
+## Later owner direction: character rescue and direct unlocks
+
+[D30–D32](docs/DECISIONS.md) require permanent playable-character progression through rescue/extraction, with optional equivalent direct purchases and varied discovery difficulty. Implement the data/state, streamed encounter markers, authority, persistence and entitlement boundaries in [CHARACTER_RESCUE_AND_UNLOCKS.md](docs/CHARACTER_RESCUE_AND_UNLOCKS.md). Preserve the existing milestone sequence; this does not authorize commerce integration or release work ahead of the movement/combat foundation.

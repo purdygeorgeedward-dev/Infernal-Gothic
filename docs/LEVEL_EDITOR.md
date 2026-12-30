@@ -46,3 +46,6 @@ Initial editor scope is single-cell authored chunks, supported rotations, matchi
 
 Public sharing, marketplace or online level downloads are not in the current scope.
 
+## Rescue encounter markers
+
+Author/place captive or stranded survivor markers, optional prerequisite locations, and extraction markers. Validate that both the target and extraction are reachable by ordinary gameplay movement, including generated chunk connections. Seeded preview must preserve encounter identity and avoid duplicate captives. See [Character collection, rescue and direct unlocks](CHARACTER_RESCUE_AND_UNLOCKS.md).

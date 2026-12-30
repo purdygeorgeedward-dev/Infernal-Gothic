@@ -209,7 +209,7 @@ The director consumes elapsed run time, level rules and current population. Inco
 
 Defeated enemies create experience pickups using known rules. Collection feeds the appropriate player progression state. Upgrade choices modify actual combat calculations; display the real effect, not invented percentages. Inspect threshold behavior at high density and prevent duplicate grants. Weapon evolutions should be explicit recipes/data, with owner-approved balancing.
 
-Persistent unlocks and between-run rewards should support replayability. Design the persistence layer separately from transient run state. Exact currency, unlock requirements and maximum levels are open for approval.
+Collecting characters and their distinctive abilities is a central progression reward. Except for starters, discover imprisoned or stranded survivors inside levels, release or pick them up, and bring them to extraction to unlock them permanently. Some characters should be exceptionally difficult to find. Optional direct in-app purchases unlock the same characters and powers without requiring the rescue. See [Character collection, rescue and direct unlocks](docs/CHARACTER_RESCUE_AND_UNLOCKS.md). Design the persistence layer separately from transient run state. Exact pricing, encounter placement, rarity values, rescue tuning, currency and maximum levels remain open for approval.
 
 ### Tarot data
 
