@@ -1,6 +1,6 @@
 # Level catalog — 80 proposed environments
 
-**Owner request:** dramatic titles, distinctive style and elaborate settings, infinite procedural composition from premade authored chunks, final bosses, optional special missions in selected levels. Every level works in portrait or landscape with the same movement-only gameplay. This is a candidate catalog, not a commitment to an exact launch level count. Base game 50 characters; seven DLCs 50 each. Level counts, lengths, rewards, exact boss mechanics and mission requirements require playtesting and owner approval.
+**Owner request:** dramatic titles, distinctive style and elaborate settings, infinite procedural composition from premade authored chunks, final bosses, optional special missions in selected levels. Every level works in portrait or landscape with the same movement-only gameplay. This is a candidate catalog, not a commitment to an exact launch level count. Base game 50 characters; DLCs 1–5 have 50 each; DLCs 6–7 have 75 each. Level counts, lengths, rewards, exact boss mechanics and mission requirements require playtesting and owner approval.
 
 The atmosphere of every stage must differ through texture palette, props, architecture, creature families, lighting, music, ambience and effects. Reuse modular connectors and construction standards, not the same bland view. Open-ended redundant map geometry should never replace thoughtfully composed spaces and dramatic landmarks. Bosses appear at the level's designed end; each final boss has a distinctive readable silhouette, major attacks, anticipation and escalation, not a giant HP sponge. Exact titles and bosses are proposals.
 
@@ -137,3 +137,7 @@ Drow houses contest the underground throne. Every drow has onyx-black skin, red 
 - Selected missions use the player's existing movement, proximity, collection/escort/capture states, never oversized reports or a new mandatory combat control. Determine whether completion is required for level victory or optional bonus before implementation. See [BOSSES_MISSIONS_COMPANIONS.md](BOSSES_MISSIONS_COMPANIONS.md).
 - Runtime supports portrait and landscape; camera, boss visibility, HUD and mission indicator reflow while the run continues. Test every level family in both orientations on Android; Linux after Android baseline.
 
+
+## Additional rescue candidates — DLCs 6 and 7
+
+[25 dragon-region allies](roster/dlc6-additional.md) and [25 underground-region allies](roster/dlc7-additional.md) are mapped onto all 20 existing stages. No stage names, design, bosses or existing missions change. Place survivors in reusable authored cages, hideouts, alcoves and safe extraction points. [Encounter rarity rules](CHARACTER_RESCUE_AND_UNLOCKS.md#random-encounter-rarity) determine which feasible encounters are available in a seeded run.

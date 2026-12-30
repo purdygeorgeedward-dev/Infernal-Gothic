@@ -351,3 +351,5 @@ Playable dragons, dragonborn and their allies fight over the succession in a sha
 **Personality / identity:** rejects succession  
 **Automatic signature:** Crown fragments form a moving blade wall  
 **Proposed unlock:** Survive the opening wave without taking damage in Where the Sun Was Eaten
+
+**Additional heroes:** [DLC6-051 to DLC6-075](dlc6-additional.md). The original 50 above remain unchanged.

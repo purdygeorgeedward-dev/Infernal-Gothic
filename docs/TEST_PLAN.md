@@ -40,7 +40,7 @@ Use existing platform access honestly. Emulator rendering or headless logic cann
 
 | ID | Check | Required evidence |
 |---|---|---|
-| ROSTER-01 | 400 concepts, 50 per release | Unique ID/name validation, per-character appearance, personality, signature, unlock; name-screening report |
+| ROSTER-01 | 450 concepts: 50 base, 50 each for DLC 1–5, 75 each for DLC 6–7 | Unique ID/name validation, per-character appearance, personality, signature, unlock; name-screening report |
 | LVL-01 | Dramatic distinct levels in both orientations | Approved art palette per environment, full stage device observations |
 | BOSS-01 | Major final boss every level | End condition/phase/defeat tests; visible readable boss in portrait and landscape |
 | MIS-01 | Selected item/hostage/capture objectives | Proximity-state validation; no mandatory active combat input; shared award once |
@@ -58,3 +58,5 @@ Use existing platform access honestly. Emulator rendering or headless logic cann
 | RES-05 | Optional direct unlock | Verified entitlement, cancellation/restore and duplicate-ownership handling; offline rescue remains available. Platform testing only after commerce implementation authorization. |
 
 See [character rescue and direct unlocks](CHARACTER_RESCUE_AND_UNLOCKS.md).
+
+- **RESCUE-RARITY:** validate Common > Rare > Super Rare > Ultra Rare weighted ordering over enough eligible seeds; reveal different captives on different runs, accessible extraction, stable encounter across rotation/reload/streaming/reconnect, and idempotent ownership. Keep numeric rates provisional.

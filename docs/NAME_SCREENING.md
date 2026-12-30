@@ -26,3 +26,7 @@ The screening log preserves the searched phrase and result status for each chara
 ## December 30, 2026 — DLC 6 and 7
 
 All 100 additional full names received individual quoted searches. Preliminary check of result previews only, up to three results each. Repeat before artwork approval. The combined index has 400 distinct full names and IDs. No exclusivity claim.
+
+## December 30, 2026 — additional DLC 6 and 7 heroes
+
+All 50 new full-name candidates received quoted web searches; result previews reviewed. Edric Valehurst matched a character in [Blackthorns Chronicles](https://www.webnovel.com/book/blackthorns-chronicles_37118439700340905/the-mission-that-failed_100442290538999303) and was replaced by Edric Vellcress (quoted recheck returned no results). Other returned previews contained partial-name matches, not exact full-name matches. Current combined roster has 450 distinct full names and IDs. No guarantee of universal exclusivity or legal clearance; recheck before final art and publication.

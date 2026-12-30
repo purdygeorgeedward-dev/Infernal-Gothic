@@ -2,7 +2,7 @@
 
 **December 30, 2026 • Proposed narrative development for owner review**
 
-The 400 characters are the foundation of an interconnected fantasy property, not interchangeable avatars. This bible extends the approved Infernal Gothic survival game concept with individual histories, story arcs, relationships and potential adaptations. Nothing here replaces existing appearance, names, abilities, rescue requirements, roster membership, approved artwork or game mechanics. This is a draft original fiction continuity for George's editorial approval.
+The original 400 characters plus the 50 additional heroes are the foundation of an interconnected fantasy property, not interchangeable avatars. This bible extends the approved Infernal Gothic survival game concept with individual histories, story arcs, relationships and potential adaptations. Nothing here replaces existing appearance, names, abilities, rescue requirements, roster membership, approved artwork or game mechanics. This is a draft original fiction continuity for George's editorial approval.
 
 ## 1. The central narrative: the Broken Light
 
@@ -50,13 +50,17 @@ All 400 individual biographies preserve the exact roster ID, name, existing sign
 | Forest of Hollow Saints — 50 | [DLC 3](character-stories/dlc3.md) |
 | Throne of Ashes — 50 | [DLC 4](character-stories/dlc4.md) |
 | Abyss Beyond the Veil — 50 | [DLC 5](character-stories/dlc5.md) |
-| Wyrmking’s Last Flight — 50 | [DLC 6](character-stories/dlc6.md) |
-| Onyx Matriarchy — 50 | [DLC 7](character-stories/dlc7.md) |
+| Wyrmking’s Last Flight — 75 | [Original 50](character-stories/dlc6.md) · [Additional 25](roster/dlc6-additional.md) |
+| Onyx Matriarchy — 75 | [Original 50](character-stories/dlc7.md) · [Additional 25](roster/dlc7-additional.md) |
 
-[All 400 biographies, structured CSV](character-stories/ALL_CHARACTER_STORIES.csv) · [Original character designs](CHARACTER_ROSTER_BIBLE.md) · [80 levels](LEVEL_CATALOG.md) · [Rescue and collection](CHARACTER_RESCUE_AND_UNLOCKS.md)
+[Original 400 biographies, structured CSV](character-stories/ALL_CHARACTER_STORIES.csv) · [Original character designs](CHARACTER_ROSTER_BIBLE.md) · [80 levels](LEVEL_CATALOG.md) · [Rescue and collection](CHARACTER_RESCUE_AND_UNLOCKS.md)
 
 ## 5. Canon and production management
 
 Maintain a single stable ID registry. Character concept and approved art are source of truth; draft lore becomes canon only after editorial approval. Add a canonical timeline, affiliations, relationships, approved pronunciation/name, voices, continuity and asset provenance as stories mature. A canonical biography should make sense regardless of how a player unlocks the character. Game balancing, combat cooldown, run seed, optional alternate outcomes and purchases are not literal universe history. Any medium-specific deviation must be scoped and documented rather than silently replacing canon.
 
 Read companion [character appeal forecast](CHARACTER_APPEAL_FORECAST.md) for likely leads and [cross-media opportunities](CROSS_MEDIA_STRATEGY.md) for prioritization. Do not start another game simply because its characters fit; Infernal Gothic's approved Android-first foundation remains priority. No new artwork, code, build, store setup or external publication beyond these design documents.
+
+## Additional regional allies (D34)
+
+The sky succession and underground struggle attract outsiders, exiles, traders, rescuers and knights; the two expansions retain their original inhabitants and identities. The white-armored knights stand against imprisonment and exploitation rather than designating any ancestry good or evil. The assassins' motives span conscience, private loyalty and resistance. Alderra Vossmere's sun fragment and Valdrisse Brightsteel's peace treaty are proposed narrative bridges between the eclipse, the liberated sky houses and subterranean rebels. The new 50 biographies are indexed by the existing stages and bosses, with specific rescue locations and rarity proposals. See [all additional biographies](roster/ADDITIONAL_DRAGON_DROW_CHARACTERS.csv). These are draft stories, not mandatory plot or production assignments.

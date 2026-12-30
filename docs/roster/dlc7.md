@@ -351,3 +351,5 @@ Drow houses contest the underground throne. Every drow has onyx-black skin, red 
 **Personality / identity:** ends hereditary rule  
 **Automatic signature:** Diadem shards converge on the strongest enemy  
 **Proposed unlock:** Survive the opening wave without taking damage in The Throne Without a Shadow
+
+**Additional heroes:** [DLC7-051 to DLC7-075](dlc7-additional.md). The original 50 above remain unchanged; additional allies may be non-drow.

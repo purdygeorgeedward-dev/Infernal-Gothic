@@ -55,9 +55,11 @@ A developer answers: what changed, what was verified, what remains unverified, a
 
 
 ## Later owner decisions (mandatory)
-- Base game 50 characters, seven DLC character rosters of 50 each. Concept roster is not permission to create assets in bulk. Each character gets a unique, screened name and clear personality, appearance, signature power and unlock concept, with varied dresses, robes, cloaks, armor and other silhouettes. Later DLCs may feature more unconventional archetypes.
+- Base game 50 characters, DLCs 1–5 of 50 each, DLCs 6–7 of 75 each. Preserve every existing concept; the supplementary batch broadens archetypes and visual diversity. Concept roster is not permission to create assets in bulk. Each character gets a unique, screened name and clear personality, appearance, signature power and unlock concept, with varied dresses, robes, cloaks, armor and other silhouettes. Later DLCs may feature more unconventional archetypes.
 - Give every level a distinct visual and audio identity, dramatic name, substantial final boss, and selected optional/required missions as approved. No new mandatory combat controls. Pets/familiars are automatic powers; protective and pursuing roles must actually behave differently.
 - Use approved alpha-channel effects for atmospheric and magical visuals. Preserve gameplay clarity, portrait/landscape parity, small character scale and Android performance.
 - README remains a public overview with approved graphics and concise conceptual summary. Detailed mechanics, rosters, level catalogs, resource lists, testing and rules belong in the linked documentation.
 
 - Character collection is central progression: find and rescue playable survivors in levels, extract them to unlock permanently; some are especially hard to find. Optional direct purchases unlock the same character and abilities. No extra combat controls, no paid-exclusive advantage, and no commerce implementation/release without appropriate approval. Follow [docs/CHARACTER_RESCUE_AND_UNLOCKS.md](docs/CHARACTER_RESCUE_AND_UNLOCKS.md).
+
+- Character rescue appearances use seeded random Common, Rare, Super Rare and Ultra Rare encounters in eligible stages. Do not reroll on rotate/reload/reconnect or guarantee everyone unlocks identical characters from level completion. Rarity is an encounter property, not a visual change or paid loot-box system.

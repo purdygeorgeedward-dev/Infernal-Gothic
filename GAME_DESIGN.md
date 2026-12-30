@@ -1,6 +1,6 @@
 # Infernal Gothic — Game Design Document
 
-> **Additional owner-approved requirements:** 50 base-game characters and seven DLCs of 50 (see the [400-character roster bible](docs/CHARACTER_ROSTER_BIBLE.md)); dramatic varied [level concepts](docs/LEVEL_CATALOG.md), bosses at every level end, selected missions and automatic [companions](docs/BOSSES_MISSIONS_COMPANIONS.md). Extensive [alpha VFX and original audio](docs/VFX_AND_AUDIO.md). No extra continuous combat input.
+> **Additional owner-approved requirements:** 50 base-game characters, five DLCs of 50 and two DLCs of 75 (see the [450-character roster bible](docs/CHARACTER_ROSTER_BIBLE.md)); dramatic varied [level concepts](docs/LEVEL_CATALOG.md), bosses at every level end, selected missions and automatic [companions](docs/BOSSES_MISSIONS_COMPANIONS.md). Extensive [alpha VFX and original audio](docs/VFX_AND_AUDIO.md). No extra continuous combat input.
 
 > **Owner update (December 29):** [The ten improvement requirements](docs/IMPROVEMENTS.md), [mandatory rules](AGENTS.md), [built-in modular level designer](docs/LEVEL_EDITOR.md), [real Tarot](docs/TAROT.md), and [design decisions](docs/DECISIONS.md) supplement and take precedence over older provisional choices. Android first; Linux second. Keep characters small at gameplay camera distance. Original music and voiceovers are intended.
 
@@ -300,4 +300,6 @@ These are explicit open design decisions. The core constraints are settled: one 
 
 ## Supplemental narrative development
 
-The [character universe bible](docs/CHARACTER_UNIVERSE_BIBLE.md) proposes a shared narrative continuity across the base game and seven expansions, with 400 individual rescue-linked biographies. Existing mechanics and approved art remain unchanged. Use concise optional narration and collection details rather than intrusive combat reports. New lore and cross-media concepts are proposed for owner review; this does not authorize changes to gameplay or implementation milestones.
+The [character universe bible](docs/CHARACTER_UNIVERSE_BIBLE.md) proposes a shared narrative continuity across the base game and seven expansions, with 450 individual rescue-linked biographies. Existing mechanics and approved art remain unchanged. Use concise optional narration and collection details rather than intrusive combat reports. New lore and cross-media concepts are proposed for owner review; this does not authorize changes to gameplay or implementation milestones.
+
+Character rescue encounters are randomized between eligible runs (Common, Rare, Super Rare, Ultra Rare); players can build very different collections. Follow [random encounter rarity](docs/CHARACTER_RESCUE_AND_UNLOCKS.md#random-encounter-rarity), with no additional continuous gameplay input or paid randomized unlocks.

@@ -1,6 +1,6 @@
 # Infernal Gothic — Technical Architecture & Implementation Plan
 
-> **Additional owner-approved requirements:** 50 base-game characters and seven DLCs of 50 (see the [400-character roster bible](docs/CHARACTER_ROSTER_BIBLE.md)); dramatic varied [level concepts](docs/LEVEL_CATALOG.md), bosses at every level end, selected missions and automatic [companions](docs/BOSSES_MISSIONS_COMPANIONS.md). Extensive [alpha VFX and original audio](docs/VFX_AND_AUDIO.md). No extra continuous combat input.
+> **Additional owner-approved requirements:** 50 base-game characters, five DLCs of 50 and two DLCs of 75 (see the [450-character roster bible](docs/CHARACTER_ROSTER_BIBLE.md)); dramatic varied [level concepts](docs/LEVEL_CATALOG.md), bosses at every level end, selected missions and automatic [companions](docs/BOSSES_MISSIONS_COMPANIONS.md). Extensive [alpha VFX and original audio](docs/VFX_AND_AUDIO.md). No extra continuous combat input.
 
 > **Owner update (December 29):** [The ten improvement requirements](docs/IMPROVEMENTS.md), [mandatory rules](AGENTS.md), [built-in modular level designer](docs/LEVEL_EDITOR.md), [real Tarot](docs/TAROT.md), and [design decisions](docs/DECISIONS.md) supplement and take precedence over older provisional choices. Android first; Linux second. Keep characters small at gameplay camera distance. Original music and voiceovers are intended.
 
@@ -441,3 +441,5 @@ Read the matching Godot 4.5 API pages before implementing each module:
 ## Later owner direction: character rescue and direct unlocks
 
 [D30–D32](docs/DECISIONS.md) require permanent playable-character progression through rescue/extraction, with optional equivalent direct purchases and varied discovery difficulty. Implement the data/state, streamed encounter markers, authority, persistence and entitlement boundaries in [CHARACTER_RESCUE_AND_UNLOCKS.md](docs/CHARACTER_RESCUE_AND_UNLOCKS.md). Preserve the existing milestone sequence; this does not authorize commerce integration or release work ahead of the movement/combat foundation.
+
+RescueDef supports four encounter rarities and stage-eligible weighted seeded selection. Persist selected rescue and valid extraction across rotations, streaming, reload and reconnect, with host authority. See [random encounter rarity](docs/CHARACTER_RESCUE_AND_UNLOCKS.md#random-encounter-rarity). Numerical weights, encounter caps and multiplayer award eligibility require tuning and owner review.
