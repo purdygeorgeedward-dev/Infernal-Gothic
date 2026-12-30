@@ -1,0 +1,20 @@
+config_version=5
+
+[application]
+config/name="Infernal Gothic"
+config/version="0.1.0-dev.1"
+run/main_scene="res://scenes/boot/boot.tscn"
+config/features=PackedStringArray("4.5", "Mobile")
+
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=6
+
+[input_devices]
+pointing/emulate_mouse_from_touch=false
+
+[rendering]
+renderer/rendering_method="mobile"

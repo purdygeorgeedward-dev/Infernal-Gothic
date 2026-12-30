@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scenes/boot/run_host.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/input/router.gd" id="2"]
+
+[sub_resource type="BoxShape3D" id="floor"]
+size = Vector3(80, 1, 80)
+
+[sub_resource type="CapsuleShape3D" id="body"]
+radius = 0.35
+height = 1.6
+
+[sub_resource type="CapsuleMesh" id="fixture"]
+radius = 0.35
+height = 1.6
+
+[node name="Boot" type="Node"]
+[node name="RunHost" type="Node3D" parent="."]
+script = ExtResource("1")
+[node name="InputRouter" type="Node" parent="RunHost"]
+script = ExtResource("2")
+[node name="Floor" type="StaticBody3D" parent="RunHost"]
+[node name="Collision" type="CollisionShape3D" parent="RunHost/Floor"]
+position = Vector3(0,-0.5,0)
+shape = SubResource("floor")
+[node name="Player" type="CharacterBody3D" parent="RunHost"]
+position = Vector3(0,0.81,0)
+[node name="Collision" type="CollisionShape3D" parent="RunHost/Player"]
+shape = SubResource("body")
+[node name="Fixture" type="MeshInstance3D" parent="RunHost/Player"]
+mesh = SubResource("fixture")
+[node name="CameraRig" type="Node3D" parent="RunHost"]
+[node name="Camera3D" type="Camera3D" parent="RunHost/CameraRig"]
+position = Vector3(0,32,16)
+rotation = Vector3(-1.107149,0,0)
+projection = 1
+size = 24.0
+current = true
+[node name="Light" type="DirectionalLight3D" parent="RunHost"]
+rotation = Vector3(-0.9,-0.6,0)
+[node name="HUD" type="CanvasLayer" parent="RunHost"]
+[node name="Clock" type="Label" parent="RunHost/HUD"]
+offset_left = 24.0
+offset_top = 24.0
+mouse_filter = 2
