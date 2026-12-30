@@ -1,0 +1,24 @@
+# Infernal Gothic — 300 character roster bible
+
+**50 characters in the base game and five DLC rosters with 50 each. 300 unique full names.** All 300 are original concept candidates with a race/species and class archetype, render-ready visual identity, personality or premise, automatic signature power, and proposed unlock. No character models or new graphics have been generated.
+
+The owner wants increasingly unusual archetypes in later DLCs. Start with recognizable fantasy characters; progressively introduce living trees, fungal people, spectral automatons, infernal hybrids and uncanny cosmic beings. Use a variety of dresses, flowing gowns, long robes, cloaks, light outfits, formalwear, armor and distinct silhouettes. Keep small in-game character scale.
+
+| Release | Count | Character briefs |
+|---|---:|---|
+| Infernal Gothic — Base Game | 50 | [Full roster](roster/base.md) |
+| Abbey of Broken Saints | 50 | [Full roster](roster/dlc1.md) |
+| Court of Endless Night | 50 | [Full roster](roster/dlc2.md) |
+| Forest of Hollow Saints | 50 | [Full roster](roster/dlc3.md) |
+| Throne of Ashes | 50 | [Full roster](roster/dlc4.md) |
+| The Abyss Beyond the Veil | 50 | [Full roster](roster/dlc5.md) |
+
+[Download/edit the complete roster index CSV](CHARACTER_ROSTER_INDEX.csv)
+
+Use the established combat contract: movement is the only continuous control. Powers and companion attacks are automatic. Unlock requirements are design proposals; avoid making every character freely available on install or claiming 300 unlocks are implemented. At least one starter must be available; owner determines initial unlocks and release pricing.
+
+Naming validation: the complete full-name index has 300 distinct entries. Public-source collision screening is maintained in [NAME_SCREENING.md](NAME_SCREENING.md). No web check can guarantee exclusivity across every unpublished work or establish trademark clearance; final names subject to review.
+
+## Render-ready concept prompts
+
+[All 300 visual prompts grouped by release](render-prompts/README.md). Individual character briefs are the source; prompt text is a production aid, not a final art asset.

@@ -25,3 +25,8 @@ Documents delivered: README, GAME_DESIGN, TECHNICAL_ARCHITECTURE, WHY_VAMPIRE_SU
 ## December 29, 2026 — Repository documentation and asset requirements
 
 Owner authorized extensive repository documentation, then requested a 300-character unlockable roster. Published design, initial proposed roster, development rules, detail on architectural components, floor/terrain textures, icon families, asset production, and the two original supplied logos. Tarot deck exists; inventory/import pending. AGENTS.md initial commit bba7a76df68568848f6212fba8546119dc65c258 established mandatory development rules. The documentation batch itself is recorded by Git. The expanded 300-character roster is the next distinct documentation change; no game code or art creation.
+
+## December 29, 2026 — Expanded game design documentation
+Owner requested 300 character concepts, 50 base + five 50-character DLCs, dramatic stage names, diverse material/creature/prop styles, small distant characters, varied costumes, extensive alpha VFX, all stages culminating in major bosses, selected mission objectives and automatic protective/pursuing pets. The initial documentation push (0b572f60ea048339cf2ce4860a96259c43447d49) was cloned and verified against all 21 original files. This batch contains 300 concept briefs, 60 level proposals, a complete name screening log and the additional systems/asset specifications. All 300 exact-phrase searches performed, 13 literal occurrence flags conservatively renamed and rechecked. No art generation, source code, build or release.
+
+Added 300 complete visual prompting briefs, six groups of 50 and a CSV index. Every prompt references its own character concept. No graphic generation.

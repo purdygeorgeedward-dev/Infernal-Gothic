@@ -1,5 +1,7 @@
 # Infernal Gothic — Game Design Document
 
+> **Additional owner-approved requirements:** 50 base-game characters and five DLCs of 50 (see the [300-character roster bible](docs/CHARACTER_ROSTER_BIBLE.md)); dramatic varied [level concepts](docs/LEVEL_CATALOG.md), bosses at every level end, selected missions and automatic [companions](docs/BOSSES_MISSIONS_COMPANIONS.md). Extensive [alpha VFX and original audio](docs/VFX_AND_AUDIO.md). No extra continuous combat input.
+
 > **Owner update (December 29):** [The ten improvement requirements](docs/IMPROVEMENTS.md), [mandatory rules](AGENTS.md), [built-in modular level designer](docs/LEVEL_EDITOR.md), [real Tarot](docs/TAROT.md), and [design decisions](docs/DECISIONS.md) supplement and take precedence over older provisional choices. Android first; Linux second. Keep characters small at gameplay camera distance. Original music and voiceovers are intended.
 
 **Version:** 1.0 design baseline · December 29, 2026  

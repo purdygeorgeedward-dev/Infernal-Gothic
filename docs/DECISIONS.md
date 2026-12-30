@@ -30,3 +30,13 @@ Superseded: any manual strike, dodge, aiming sticks, combo button, combat report
 **D20 — Approved by owner (18:36 MST):** Specify 300 distinct unlockable playable characters with detailed descriptions. Render all after approval; no artwork generated in this task. Roster mechanics, exact names, stats, and unlock thresholds remain proposed until owner approves them.
 
 **D21 — Approved by owner (18:39 MST):** Base game 50 playable characters, followed by five DLC rosters of 50 characters each, for 300 total. The full roster bible is the production plan; no DLC price, schedule, or final unlock stats decided yet.
+
+**D22 — Approved:** each level has a distinctive named style, materials, props, monster families and audiovisual identity. Dramatic level names; portrait and landscape both work. Catalog proposes 60 levels across releases; count is not approved as fixed.
+
+**D23 — Approved:** a wide range of character apparel and silhouettes, including long robes, dresses, cloaks, armor and varied styles. Later DLCs may become increasingly strange; all 300 names distinct and checked for public usage.
+
+**D24 — Approved:** extensive alpha transparency effects, including halos, sigils/graces, ghosts, lightning, fireballs and levels full of fire; retain gameplay clarity and Android performance.
+
+**D25 — Approved:** all levels have end bosses (major creatures or powerful villains). Selected levels have special items, hostages or capture objectives. Pets as automatic powers can hover near the player for protection or pursue distant enemies. No additional mandatory attack controls.
+
+**D26 — Proposed business recommendation, not approved:** complete free base game plus five paid one-time DLCs; no prices or store/release decisions made.

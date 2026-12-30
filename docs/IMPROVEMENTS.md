@@ -31,3 +31,5 @@ The owner confirmed characters should be small on screen, far enough back that l
 
 The requirements above are explicit owner direction. Character names, specific roster count, item stats, exact tarot bonuses, theme list, voice casting, music track list and editor advanced features remain proposals until approved.
 
+
+Additional approved requirements: 300 total characters (50 + five DLCs of 50); see [roster bible](CHARACTER_ROSTER_BIBLE.md). [60 proposed level concepts](LEVEL_CATALOG.md) have distinctive palettes and end bosses; [boss/mission/companion rules](BOSSES_MISSIONS_COMPANIONS.md) preserve movement-only combat. Extensive [alpha-channel effects and original sound](VFX_AND_AUDIO.md) are required.

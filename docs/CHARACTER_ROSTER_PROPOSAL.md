@@ -6,8 +6,8 @@ Every signature attack is automatic. A player's choice of character changes thei
 
 | Character | Race / class archetype | Personality and signature look | Starting automatic power |
 |---|---|---|---|
-| Aldric Veyne, the Broken Oath | Human fallen paladin | Noble but embittered knight in cracked blackened plate; tarnished sun emblem | Funeral Cross: periodic sweeping holy-dark arc |
-| Seraphine Vale, the Black Veil | Human witch | Sardonic, elegant scholar of curses; jet-black veil and silver ritual jewelry | Witchfire familiars circle and strike nearby enemies |
+| Aldrevan Veilmark, the Broken Oath | Human fallen paladin | Noble but embittered knight in cracked blackened plate; tarnished sun emblem | Funeral Cross: periodic sweeping holy-dark arc |
+| Seravelle Veylthorn, the Black Veil | Human witch | Sardonic, elegant scholar of curses; jet-black veil and silver ritual jewelry | Witchfire familiars circle and strike nearby enemies |
 | Voren Ashmark | Tiefling warlock | Charismatic infernal aristocrat; swept horns, long coat, sly grin | Ember Pact: homing bolts of infernal flame |
 | Mirelle Gravesong | Half-elf bard | Mournful gothic musician, dramatic stage presence, flowing funeral attire | Dirge: radiating sound shockwaves at intervals |
 | Thrain Ironwake | Dwarf fighter | Gruff veteran with grim humor, scarred armor and oversized hammer | Thunder Maul: periodic ground shockwave |
@@ -17,17 +17,17 @@ Every signature attack is automatic. A player's choice of character changes thei
 | Ilyana Nocturne | Human necromancer / wizard | Morbidly curious, immaculate funeral robes and skull scepter | Bone Choir: spectral bones orbit and pierce |
 | Sable Quickwick | Halfling rogue | Quick-witted thief with oversized hood and mismatched daggers | Cutpurse: short-range rotating blades |
 | Pym Cinderbolt | Gnome artificer / inventor | Manic gadgeteer, goggles and brass-and-bone contraption | Clockwork Wisps: delayed explosive automatons |
-| Kael Drakescar | Dragonkin sorcerer | Proud outcast with obsidian scales and glowing cracks | Cinder Breath: periodic cone toward nearby threat |
+| Khaelvorn Cindercrest | Dragonkin sorcerer | Proud outcast with obsidian scales and glowing cracks | Cinder Breath: periodic cone toward nearby threat |
 | Isolde Moonwrath | Aasimar cleric | Stoic fallen celestial, torn silver wings motif and dark habit | Argent Vigil: rhythmic protective damaging aura |
 | Vargha Fenwolf | Shapeshifter druid | Ferocious, mystical nature guardian, fur mantle and thorn staff | Briar Swarm: erupting circles of thorns |
-| Cassian Mourne | Human monk | Ascetic with a fatalistic sense of humor, inked prayer wraps | Phantom Fists: pulses of strikes around the body |
-| Nyx Duskweaver | Half-elf illusionist | Theatrical, playful and unpredictable, mirror-mask accessories | Mirror Shades: brief decoys that automatically strike |
+| Cassivar Grimsuture | Human monk | Ascetic with a fatalistic sense of humor, inked prayer wraps | Phantom Fists: pulses of strikes around the body |
+| Nythrae Gloamloom | Half-elf illusionist | Theatrical, playful and unpredictable, mirror-mask accessories | Mirror Shades: brief decoys that automatically strike |
 | Morvane Blacktide | Dhampir blood mage | Patient, aristocratic predator with red velvet and pale features | Sanguine Orbs: draining projectiles with a distinct rhythm |
-| Sister Belladonna | Human inquisitor | Resolute, intimidating hunter of demons, black ceremonial armor | Sanctified Chains: automatic tether-like hits |
-| Garruk Stonehide | Orc champion | Surprisingly gentle giant outside combat, stone-and-iron armor | Gravebreaker: heavy area impacts |
+| Sister Bellavren Thornseal | Human inquisitor | Resolute, intimidating hunter of demons, black ceremonial armor | Sanctified Chains: automatic tether-like hits |
+| Grulvik Stonehide | Orc champion | Surprisingly gentle giant outside combat, stone-and-iron armor | Gravebreaker: heavy area impacts |
 | Lilith Ashpetal | Fey shadow sorceress | Eerie, mischievous fae with thorned wings silhouette | Mothstorm: small dark moth-like projectiles |
 | Hakan Emberheart | Dwarf runepriest | Dry-witted artisan who treats magic as craft; etched iron mantle | Rune Circle: periodic bursts from engraved sigils |
-| Ophelia Wraithborne | Revenant knight | Haunted but compassionate protector, ghostly veil over armor | Wraith Lance: periodic spectral charge of projectiles |
+| Ofelira Wraithmantle | Revenant knight | Haunted but compassionate protector, ghostly veil over armor | Wraith Lance: periodic spectral charge of projectiles |
 | Skarr the Exile | Lizardfolk ranger | Laconic survivor, obsidian spear and reptilian silhouette | Venom Spines: area scatter of poison projectiles |
 | Rowan of the Last Pyre | Human alchemist | Idealistic but obsessive apothecary, bottles and dark apron | Corpsefire Flask: automatic area effects at target locations |
 

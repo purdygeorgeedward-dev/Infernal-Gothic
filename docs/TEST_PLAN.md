@@ -35,3 +35,14 @@ These are planned acceptance tests. Mark each actual run PASS/FAIL/BLOCKED/NOT R
 
 Use existing platform access honestly. Emulator rendering or headless logic cannot substitute for phone feel or voice/network testing. No automatic publishing. 
 
+
+## Added owner requirements
+
+| ID | Check | Required evidence |
+|---|---|---|
+| ROSTER-01 | 300 concepts, 50 per release | Unique ID/name validation, per-character appearance, personality, signature, unlock; name-screening report |
+| LVL-01 | Dramatic distinct levels in both orientations | Approved art palette per environment, full stage device observations |
+| BOSS-01 | Major final boss every level | End condition/phase/defeat tests; visible readable boss in portrait and landscape |
+| MIS-01 | Selected item/hostage/capture objectives | Proximity-state validation; no mandatory active combat input; shared award once |
+| PET-01 | Defensive hover vs distant pursuit | Actual distinct companion targeting, orbit/pursuit/return behavior and authoritative damage |
+| VFX-01 | Alpha-channel effects with dense combat | Compare approved references; no alpha rectangles, clipping or severe overdraw; Android performance |
