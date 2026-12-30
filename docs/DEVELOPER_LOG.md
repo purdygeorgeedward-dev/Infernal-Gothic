@@ -43,3 +43,11 @@ George authorized construction from main 3dbb3d9. 174667844f7527e03f71a665271061
 4ae1139ca48af2007501409a40e860b1e9437819 adds project.godot, scenes/boot/{boot.tscn,run_host.gd}, scripts/input/router.gd and tests/movement.gd. Reference basis in docs/WHY_VAMPIRE_SURVIVORS_WORKS.md. Movement-only input follows that analysis. Drag thresholds and orthographic framing are prototype choices. No production art or combat.
 
 Linux headless Godot 4.5.stable.official.876b29033, Mobile configured, dummy rendering. Public boot and --headless -s tests/movement.gd passed with synthetic touches, four quadrants, both sizes, floor contact, release/cancel, focus signal and resize. No Android SDK detected. Gates 0–1 remain open for export toolchain, real sensor rotation, touch, framing and performance on Galaxy A26 before waves, automatic attack and XP. No release.
+
+## December 30, 2026 · 05:16 MST · Expansion planning
+
+George requested dragon and drow expansions. Base main c9f504607791b523a94b7b6f7f19608e2754f354. Restored missing production text in 3737a0d9cd276f936eb9f4aecfaed2f52eb6694f. Expansion commit ea2471c2fff9cb6cb045862dad37d8a3d6823612 preserves earlier roster entries and extends both CSVs. Working titles and gameplay details remain proposals.
+
+Changed files including this log — README.md, AGENTS.md, GAME_DESIGN.md, TECHNICAL_ARCHITECTURE.md, docs/IMPROVEMENTS.md, docs/CHARACTER_ROSTER_BIBLE.md, docs/LEVEL_CATALOG.md, docs/ASSET_PRODUCTION_PLAN.md, docs/TEST_PLAN.md, docs/roster/dlc5.md, docs/render-prompts/README.md, docs/roster/base.md, docs/roster/dlc1.md, docs/roster/dlc2.md, docs/roster/dlc3.md, docs/roster/dlc4.md, docs/CHARACTER_ROSTER_INDEX.csv, docs/render-prompts/ALL_VISUAL_PROMPTS.csv, docs/roster/dlc6.md, docs/render-prompts/dlc6.md, docs/roster/dlc7.md, docs/render-prompts/dlc7.md, docs/DECISIONS.md, docs/NAME_SCREENING.md, docs/DEVELOPER_LOG.md.
+
+Verified GitHub contents against intended text, 400 distinct IDs and full names, 400 data rows per CSV, 50 matching drow appearance specifications in each new drow document, 80 level entries. No game build, generated art or runtime changes. Pending art review, balance and implementation.
