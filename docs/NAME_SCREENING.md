@@ -22,3 +22,7 @@ Scope: preliminary exact-phrase public web searches of **all 300 original full c
 
 The screening log preserves the searched phrase and result status for each character in [NAME_SCREENING.csv](NAME_SCREENING.csv). For any final public-release names, perform trademark, game database, publishing catalog and store searches as appropriate. Generic given names, mythic/class archetypes and conventional words may occur elsewhere; our rule is distinct whole character names, not exclusive ownership of common words. Any changed name must be rechecked before asset generation or shipping.
 
+
+## December 30, 2026 — DLC 6 and 7
+
+All 100 additional full names received individual quoted searches. Preliminary check of result previews only, up to three results each. Repeat before artwork approval. The combined index has 400 distinct full names and IDs. No exclusivity claim.

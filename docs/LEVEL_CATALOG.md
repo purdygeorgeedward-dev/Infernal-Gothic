@@ -1,6 +1,6 @@
-# Level catalog — 60 proposed environments
+# Level catalog — 80 proposed environments
 
-**Owner request:** dramatic titles, distinctive style and elaborate settings, infinite procedural composition from premade authored chunks, final bosses, optional special missions in selected levels. Every level works in portrait or landscape with the same movement-only gameplay. This is a candidate catalog, not a commitment to an exact launch level count. Base game 50 characters; five DLCs 50 each. Level counts, lengths, rewards, exact boss mechanics and mission requirements require playtesting and owner approval.
+**Owner request:** dramatic titles, distinctive style and elaborate settings, infinite procedural composition from premade authored chunks, final bosses, optional special missions in selected levels. Every level works in portrait or landscape with the same movement-only gameplay. This is a candidate catalog, not a commitment to an exact launch level count. Base game 50 characters; seven DLCs 50 each. Level counts, lengths, rewards, exact boss mechanics and mission requirements require playtesting and owner approval.
 
 The atmosphere of every stage must differ through texture palette, props, architecture, creature families, lighting, music, ambience and effects. Reuse modular connectors and construction standards, not the same bland view. Open-ended redundant map geometry should never replace thoughtfully composed spaces and dramatic landmarks. Bosses appear at the level's designed end; each final boss has a distinctive readable silhouette, major attacks, anticipation and escalation, not a giant HP sponge. Exact titles and bosses are proposals.
 
@@ -93,6 +93,40 @@ The atmosphere of every stage must differ through texture palette, props, archit
 | The Hall of the Unmoored | Black floating stone platforms, blue mist, impossible arches and no visible horizon | Shadow spirits, drifting eyes; **The Unmoored Watcher** | Reach the black lantern |
 | The Observatory of Impossible Stars | Dark crystalline stone, silver constellations, suspended rings and luminous glyphs | Eldritch eyes, star swarms; **The Eye Outside the Sky** | Recover an impossibly shaped relic |
 | Beyond the Veil of Midnight | Elaborate otherworldly temple of translucent glyphs, obsidian marble, cosmic light and violet energy | Strange eldritch elites and abyssal spirits; **The Sovereign Beyond the Veil** | Survive the final encounter |
+
+## DLC 6 — The Wyrmking’s Last Flight
+
+Playable dragons, dragonborn and their allies fight over the succession in a shattered sky kingdom.
+
+| Level | Visual identity and modular features | Native creatures / final boss | Optional mission idea |
+|---|---|---|---|
+| The Cliff of First Wings | Wind-cut chalk nests and silk windsocks | Kite eels / **The Egg Thief** | Rescue the last hatchling |
+| The Brass Molting House | Copper vats and translucent scale curtains | Acid mites / **Grand Flayer Olt** | Free the chained drake |
+| A Glacier Full of Fire | Blue ice over pulsing magma tubes | Steam wraiths / **The Furnace Below** | Recover the frozen spark |
+| The Sky Whalers’ Graveyard | Suspended hulls and torn scarlet sails | Hook gulls / **Commodore Nine Harpoons** | Cut the flagship loose |
+| The Choir of Glass Peaks | Amethyst spires and singing bridges | Crystal moths / **Mother Resonance** | Restore the three tuning forks |
+| The Orchard of Thunder | Copper trees and rain-filled terraces | Ball lightning sprites / **Old Forked Sky** | Gather the storm fruit |
+| The Salt Sea Aflame | White flats and burning oil channels | Brine serpents / **Admiral Blackfin** | Escort the water carrier |
+| The Mint of Hungry Kings | Gold presses and coin waterfalls | Gilt mimics / **The Collector of Teeth** | Steal the royal die |
+| The Parliament of Bones | Rib vaults and fossil thrones | Marrow knights / **Speaker of Extinct Houses** | Return the missing skull |
+| Where the Sun Was Eaten | Eclipsed caldera and basalt launch ramps | Sunless wyverns / **The Hollow Wyrmking** | Rekindle the crown beacon |
+
+## DLC 7 — The Onyx Matriarchy
+
+Drow houses contest the underground throne. Every drow has onyx-black skin, red eyes and white hair. Preserve the black complexion under colored lighting.
+
+| Level | Visual identity and modular features | Native creatures / final boss | Optional mission idea |
+|---|---|---|---|
+| The Stairs That Drink the Moon | Silver spillways in polished obsidian | Blind cave rays / **The Stairkeeper** | Retrieve the moon mirror |
+| The Indigo Silk Exchange | Suspended looms and violet market stalls | Thread thieves / **The Unraveller** | Extract the disguised envoy |
+| The Reservoir of Names | Still black pools and floating name tablets | Ink leeches / **The Forgetful Queen** | Recover the stolen name |
+| Opera of the Poisoned Kiss | Malachite balconies and velvet fly towers | Masked understudies / **The Last Soprano** | Find the antidote |
+| The Pale Root Warrens | Ivory root tunnels and luminous bulb gardens | Burrowing mantises / **The Walking Orchard** | Rescue the root tender |
+| The House of Unlit Mirrors | Silverless frames and rotating lacquer walls | Reflection doubles / **Lady Otherhand** | Identify the true heir |
+| The Gallows of White Silk | Bone gantries and knotted banners | Noose phantoms / **The Mercy Widow** | Free the condemned duelist |
+| The City Beneath the City | Inverted towers and bronze lift cages | Ceiling hunters / **The Upside-Down Duke** | Escort the liftwright |
+| The War of Seven Veils | Fortified pavilions and torn heraldry | House assassins / **The Seventh Sister** | Capture the false herald |
+| The Throne Without a Shadow | Lightless dais rings and cold ruby inlays | Crown revenants / **The First Matriarch** | Return the exile’s signet |
 
 ## Level authoring and presentation requirements
 

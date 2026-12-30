@@ -1,4 +1,4 @@
-# 300 individual character visual prompts
+# 400 individual character visual prompts
 
 **Text only.** The owner will render/approve artwork. Each prompt is derived from the unique character concept and shares a restrained, consistent gothic visual language. Use only approved generated results for modeling. Do not redraw or substitute art without approval.
 
@@ -12,6 +12,8 @@ Render one landscape character modeling reference sheet per character, with the 
 | Forest of Hollow Saints | [50 prompts](dlc3.md) |
 | Throne of Ashes | [50 prompts](dlc4.md) |
 | The Abyss Beyond the Veil | [50 prompts](dlc5.md) |
+| The Wyrmking’s Last Flight | [50 prompts](dlc6.md) |
+| The Onyx Matriarchy | [50 prompts](dlc7.md) |
 
 [Complete prompt CSV for batch production](ALL_VISUAL_PROMPTS.csv).
 

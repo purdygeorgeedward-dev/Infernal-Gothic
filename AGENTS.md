@@ -55,7 +55,7 @@ A developer answers: what changed, what was verified, what remains unverified, a
 
 
 ## Later owner decisions (mandatory)
-- Base game 50 characters, five DLC character rosters of 50 each. Concept roster is not permission to create assets in bulk. Each character gets a unique, screened name and clear personality, appearance, signature power and unlock concept, with varied dresses, robes, cloaks, armor and other silhouettes. Later DLCs may feature more unconventional archetypes.
+- Base game 50 characters, seven DLC character rosters of 50 each. Concept roster is not permission to create assets in bulk. Each character gets a unique, screened name and clear personality, appearance, signature power and unlock concept, with varied dresses, robes, cloaks, armor and other silhouettes. Later DLCs may feature more unconventional archetypes.
 - Give every level a distinct visual and audio identity, dramatic name, substantial final boss, and selected optional/required missions as approved. No new mandatory combat controls. Pets/familiars are automatic powers; protective and pursuing roles must actually behave differently.
 - Use approved alpha-channel effects for atmospheric and magical visuals. Preserve gameplay clarity, portrait/landscape parity, small character scale and Android performance.
 - README remains a public overview with approved graphics and concise conceptual summary. Detailed mechanics, rosters, level catalogs, resource lists, testing and rules belong in the linked documentation.

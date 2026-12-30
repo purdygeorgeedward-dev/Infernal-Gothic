@@ -40,7 +40,7 @@ Use existing platform access honestly. Emulator rendering or headless logic cann
 
 | ID | Check | Required evidence |
 |---|---|---|
-| ROSTER-01 | 300 concepts, 50 per release | Unique ID/name validation, per-character appearance, personality, signature, unlock; name-screening report |
+| ROSTER-01 | 400 concepts, 50 per release | Unique ID/name validation, per-character appearance, personality, signature, unlock; name-screening report |
 | LVL-01 | Dramatic distinct levels in both orientations | Approved art palette per environment, full stage device observations |
 | BOSS-01 | Major final boss every level | End condition/phase/defeat tests; visible readable boss in portrait and landscape |
 | MIS-01 | Selected item/hostage/capture objectives | Proximity-state validation; no mandatory active combat input; shared award once |

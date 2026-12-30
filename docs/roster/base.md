@@ -2,7 +2,7 @@
 
 Recognizable tabletop-inspired fantasy archetypes; library, cathedral, crypt, woodland, castle and infernal environments.
 
-**Proposed production briefs.** The owner requested a 50-character base game and five 50-character expansions. Each character below is a named, original design candidate with its own automatic power and unlock concept. Exact names, art, level assignments and balancing require approval. No artwork has been created. Final race terminology must be original or appropriately licensed. Character appearance is judged primarily at the small in-game camera scale, with detailed costume/face references for selection art. Unlock concepts are challenges, not finalized thresholds.
+**Proposed production briefs.** The owner requested a 50-character base game and seven 50-character expansions. Each character below is a named, original design candidate with its own automatic power and unlock concept. Exact names, art, level assignments and balancing require approval. No artwork has been created. Final race terminology must be original or appropriately licensed. Character appearance is judged primarily at the small in-game camera scale, with detailed costume/face references for selection art. Unlock concepts are challenges, not finalized thresholds.
 
 ## BASE-001 — Aldrevan Veilmark, the Broken Oath
 **Archetype:** Human fallen paladin  

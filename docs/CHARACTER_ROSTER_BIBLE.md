@@ -1,6 +1,6 @@
-# Infernal Gothic — 300 character roster bible
+# Infernal Gothic — 400 character roster bible
 
-**50 characters in the base game and five DLC rosters with 50 each. 300 unique full names.** All 300 are original concept candidates with a race/species and class archetype, render-ready visual identity, personality or premise, automatic signature power, and proposed unlock. No character models or new graphics have been generated.
+**50 characters in the base game and seven DLC rosters with 50 each. 400 unique full names.** All 400 are original concept candidates with a race/species and class archetype, render-ready visual identity, personality or premise, automatic signature power, and proposed unlock. No character models or new graphics have been generated.
 
 The owner wants increasingly unusual archetypes in later DLCs. Start with recognizable fantasy characters; progressively introduce living trees, fungal people, spectral automatons, infernal hybrids and uncanny cosmic beings. Use a variety of dresses, flowing gowns, long robes, cloaks, light outfits, formalwear, armor and distinct silhouettes. Keep small in-game character scale.
 
@@ -12,15 +12,17 @@ The owner wants increasingly unusual archetypes in later DLCs. Start with recogn
 | Forest of Hollow Saints | 50 | [Full roster](roster/dlc3.md) |
 | Throne of Ashes | 50 | [Full roster](roster/dlc4.md) |
 | The Abyss Beyond the Veil | 50 | [Full roster](roster/dlc5.md) |
+| The Wyrmking’s Last Flight | 50 | [Full roster](roster/dlc6.md) |
+| The Onyx Matriarchy | 50 | [Full roster](roster/dlc7.md) |
 
 [Download/edit the complete roster index CSV](CHARACTER_ROSTER_INDEX.csv)
 
-Use the established combat contract: movement is the only continuous control. Powers and companion attacks are automatic. Unlock requirements are design proposals; avoid making every character freely available on install or claiming 300 unlocks are implemented. At least one starter must be available; owner determines initial unlocks and release pricing.
+Use the established combat contract: movement is the only continuous control. Powers and companion attacks are automatic. Unlock requirements are design proposals; avoid making every character freely available on install or claiming 400 unlocks are implemented. At least one starter must be available; owner determines initial unlocks and release pricing.
 
-Naming validation: the complete full-name index has 300 distinct entries. Public-source collision screening is maintained in [NAME_SCREENING.md](NAME_SCREENING.md). No web check can guarantee exclusivity across every unpublished work or establish trademark clearance; final names subject to review.
+Naming validation: the complete full-name index has 400 distinct entries. Public-source collision screening is maintained in [NAME_SCREENING.md](NAME_SCREENING.md). No web check can guarantee exclusivity across every unpublished work or establish trademark clearance; final names subject to review.
 
 ## Render-ready concept prompts
 
-[All 300 visual prompts grouped by release](render-prompts/README.md). Individual character briefs are the source; prompt text is a production aid, not a final art asset.
+[All 400 visual prompts grouped by release](render-prompts/README.md). Individual character briefs are the source; prompt text is a production aid, not a final art asset.
 
 **Required visual sheet format (owner instruction):** one image per character with exact name, face portrait in a corner, and front, side and back full-body views consistent in every detail. See the revised prompts.

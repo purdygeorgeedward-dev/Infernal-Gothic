@@ -8,7 +8,7 @@ This project needs numerous original characters and environmental assets. Do not
 4. **Procedural world + editor proof:** combine actual premade chunks with repeatable generation and built-in placement/validation tool. Measure seams, frame times and readability.
 5. **Tarot and interface:** actual deck already supplied; inventory exact 78 faces and back, use original art. Rig/animate skeletal hand ritual; grant real bonuses. Approve icons from ICON_CATALOG.md.
 6. **Audio system:** approved original gothic music, ambient loops, action feedback, item reveal, character voices and sparse narration. Do not narrate reports every few seconds. Compose or source only original/appropriately licensed music. Distinct cue profiles for menu, exploration/combat, rising pressure, boss and results; ensure voice/chat intelligibility and independent levels.
-7. **Roster scale:** owner requested 300 individual unlockable characters: 50 in the base game plus five DLCs of 50 each. Work from [CHARACTER_ROSTER_BIBLE.md](CHARACTER_ROSTER_BIBLE.md), select a small initial approved gameplay-representative batch, and render these in coherent batches grouped by visual family. Validate model and concept likeness, small-scale silhouette, weapon, animation, portrait and voice before expanding. No uniform recolors advertised as unique designs.
+7. **Roster scale:** owner requested 400 individual unlockable characters: 50 in the base game plus seven DLCs of 50 each. Work from [CHARACTER_ROSTER_BIBLE.md](CHARACTER_ROSTER_BIBLE.md), select a small initial approved gameplay-representative batch, and render these in coherent batches grouped by visual family. Validate model and concept likeness, small-scale silhouette, weapon, animation, portrait and voice before expanding. No uniform recolors advertised as unique designs.
 8. **Additional monsters and themes:** new monsters, automatic powers, magic items and environment kits based on approved concepts. Maintain component standards and license records.
 9. **Linux:** after Android gameplay and content validation, use same data/art with tested desktop directional input and responsive layouts; no different gameplay design.
 
@@ -21,7 +21,7 @@ Source candidates include properly licensed models, materials and textures from 
 Track stable ID, family, design/owner reference, proposed source or rendering brief, creator/source, license, approval state, master file and digest, runtime path, LOD/collision/texture budget, actual device test status and credit. One row per actual asset. Use the source catalog/texture/icon docs as needed backlog. No asset counts are claimed complete until they are inventoried and verified.
 
 
-See [60 level concepts](LEVEL_CATALOG.md), [VFX and audio catalog](VFX_AND_AUDIO.md), and [bosses, missions and companions](BOSSES_MISSIONS_COMPANIONS.md). Render the roster in 50-character release batches; approve concepts before rendering.
+See [80 level concepts](LEVEL_CATALOG.md), [VFX and audio catalog](VFX_AND_AUDIO.md), and [bosses, missions and companions](BOSSES_MISSIONS_COMPANIONS.md). Render the roster in 50-character release batches; approve concepts before rendering.
 
 ## Character geometry and shading · December 30, 2026
 

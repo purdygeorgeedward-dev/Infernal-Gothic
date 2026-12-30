@@ -52,3 +52,7 @@ George authorized construction in the documented milestone order. Character shee
 ## Character geometry and shading · December 30, 2026
 
 Player characters receive the highest per-model polygon budgets. Preserve silhouettes, joint deformation and prominent costume shapes in geometry. Bake fine relief such as embroidery, engraved armor and leather grain into tangent-space normal maps. Check readability and shimmer at gameplay distance in both orientations. Set numerical budgets after measuring representative scenes on Galaxy A26.
+
+## D29 — December 30, 2026
+
+George requested two additional expansions devoted to dragons and drow. This extends D20–D21 to seven expansions and 400 concepts at the existing 50 per release. DLC 6 and 7 titles, levels, characters and unlocks are proposals. Drow have onyx-black skin, red eyes and white hair. D23, D27 and D28 apply to both batches.
