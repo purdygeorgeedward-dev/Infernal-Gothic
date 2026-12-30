@@ -1,4 +1,4 @@
-<img src="art/infernal-gothic-logo.png" width="540" alt="Infernal Gothic" />
+<img src="art/infernal-gothic-logo-background.jpg" width="540" alt="Infernal Gothic" />
 
 # Infernal Gothic
 
