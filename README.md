@@ -24,6 +24,8 @@ Survive alone or with friends. Move, collect experience, discover powerful weapo
 
 The initial showcase candidates span armored knights, flowing robes, dresses and cloaks: Aldrevan Veilmark (fallen paladin), Seravelle Veylthorn (witch), Vesper Nightglass (shadow rogue), Ilyana Nocturne (necromancer), Rurik Bonebreaker (barbarian), and Thrain Ironwake (dwarf warrior).
 
+Explore the [character universe and story bible](docs/CHARACTER_UNIVERSE_BIBLE.md), including individual backstories for all 400 survivors and their connections to the game's regions. The [appeal forecast](docs/CHARACTER_APPEAL_FORECAST.md) and [cross-media strategy](docs/CROSS_MEDIA_STRATEGY.md) are editorial proposals.
+
 Further graphics will use owner-approved character and level concepts. The supplied logo is preserved unchanged; Messoth from the Wesnoth Mobile project is the intended typeface.
 
 ## Explore the design

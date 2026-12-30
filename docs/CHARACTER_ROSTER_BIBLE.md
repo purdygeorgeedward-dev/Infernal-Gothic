@@ -26,3 +26,7 @@ Naming validation: the complete full-name index has 400 distinct entries. Public
 [All 400 visual prompts grouped by release](render-prompts/README.md). Individual character briefs are the source; prompt text is a production aid, not a final art asset.
 
 **Required visual sheet format (owner instruction):** one image per character with exact name, face portrait in a corner, and front, side and back full-body views consistent in every detail. See the revised prompts.
+
+## Character universe and expanded backstories
+
+[Character universe bible](CHARACTER_UNIVERSE_BIBLE.md) links all 400 individual proposed biographies to existing stage/boss concepts and rescue progression. [All biographies (CSV)](character-stories/ALL_CHARACTER_STORIES.csv) · [Appeal forecast](CHARACTER_APPEAL_FORECAST.md) · [Cross-media strategy](CROSS_MEDIA_STRATEGY.md). Original briefs, exact names, artwork and signature abilities remain the source of truth; proposed new stories require editorial approval before becoming canon.

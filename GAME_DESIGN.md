@@ -298,3 +298,6 @@ These are explicit open design decisions. The core constraints are settled: one 
 
 **Infernal Gothic is an original Purdy Design project.**
 
+## Supplemental narrative development
+
+The [character universe bible](docs/CHARACTER_UNIVERSE_BIBLE.md) proposes a shared narrative continuity across the base game and seven expansions, with 400 individual rescue-linked biographies. Existing mechanics and approved art remain unchanged. Use concise optional narration and collection details rather than intrusive combat reports. New lore and cross-media concepts are proposed for owner review; this does not authorize changes to gameplay or implementation milestones.

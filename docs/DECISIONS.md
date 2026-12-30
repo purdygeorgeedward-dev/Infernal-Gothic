@@ -62,3 +62,5 @@ George requested two additional expansions devoted to dragons and drow. This ext
 **D31 — Approved by owner (December 30, 15:51 MST):** Optional in-app purchases can obtain characters instead of grinding through levels to find them. No specific price or commerce deployment approved.
 
 **D32 — Approved by owner (December 30, 15:51–15:52 MST):** Some characters should be particularly hard to find. Collecting characters and their special abilities is part of the fun. [Character collection, rescue and direct unlocks](CHARACTER_RESCUE_AND_UNLOCKS.md) records the current progression specification; earlier roster conditions are provisional rescue prerequisites.
+
+**D33 — December 30, 2026 (15:57 MST):** Owner requested an assessment of ways to utilize the 400 characters across media, likely fan favorites, and brief individual backstories integrated with existing game narrative. The [character universe bible](CHARACTER_UNIVERSE_BIBLE.md), [appeal forecast](CHARACTER_APPEAL_FORECAST.md) and [cross-media strategy](CROSS_MEDIA_STRATEGY.md) are proposals for editorial review; no new gameplay, visual changes, product releases, pricing or commercial clearance approved.
