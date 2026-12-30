@@ -30,3 +30,8 @@ Owner authorized extensive repository documentation, then requested a 300-charac
 Owner requested 300 character concepts, 50 base + five 50-character DLCs, dramatic stage names, diverse material/creature/prop styles, small distant characters, varied costumes, extensive alpha VFX, all stages culminating in major bosses, selected mission objectives and automatic protective/pursuing pets. The initial documentation push (0b572f60ea048339cf2ce4860a96259c43447d49) was cloned and verified against all 21 original files. This batch contains 300 concept briefs, 60 level proposals, a complete name screening log and the additional systems/asset specifications. All 300 exact-phrase searches performed, 13 literal occurrence flags conservatively renamed and rechecked. No art generation, source code, build or release.
 
 Added 300 complete visual prompting briefs, six groups of 50 and a CSV index. Every prompt references its own character concept. No graphic generation.
+
+## December 29, 2026 — Turnaround prompt standard
+Owner directed each character image to contain a face portrait in one corner, matching front/side/back full-body views, and the name. Updated all 300 text prompts, six 50-prompt files, CSV and sheet instructions cumulatively. Existing character identities, gameplay, models and logo files unchanged. No actual artwork generated.
+
+Owner additionally specified full painterly AAA game-character designs. This exact style direction is repeated in all 300 individual prompts while preserving the requested turnaround layout.

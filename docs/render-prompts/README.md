@@ -2,7 +2,7 @@
 
 **Text only.** The owner will render/approve artwork. Each prompt is derived from the unique character concept and shares a restrained, consistent gothic visual language. Use only approved generated results for modeling. Do not redraw or substitute art without approval.
 
-Render a clear, full-body three-quarter reference first. After approval, make matching orthographic modeling views, expression/face close-up and weapon/VFX studies as needed. At gameplay scale, small bodies and distinct silhouettes matter more than unnecessary fine geometry.
+Render one landscape character modeling reference sheet per character, with the name clearly printed, corner face portrait, and matching full-body orthographic front, side and back views. Keep identical costume, proportions, palette, weapons and accessories across all views. Additional expression/weapon/VFX studies only after owner approval. At gameplay scale, small bodies and distinct silhouettes matter more than unnecessary fine geometry.
 
 | Release | Prompts |
 |---|---:|
@@ -14,3 +14,5 @@ Render a clear, full-body three-quarter reference first. After approval, make ma
 | The Abyss Beyond the Veil | [50 prompts](dlc5.md) |
 
 [Complete prompt CSV for batch production](ALL_VISUAL_PROMPTS.csv).
+
+**Art quality:** full painterly AAA dark-fantasy game character designs, sophisticated materials and expressive faces, never generic rough sketches or flat cartoon substitutes. Keep the orthographic modeling views consistent and precisely readable.

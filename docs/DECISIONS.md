@@ -40,3 +40,7 @@ Superseded: any manual strike, dodge, aiming sticks, combo button, combat report
 **D25 — Approved:** all levels have end bosses (major creatures or powerful villains). Selected levels have special items, hostages or capture objectives. Pets as automatic powers can hover near the player for protection or pursue distant enemies. No additional mandatory attack controls.
 
 **D26 — Proposed business recommendation, not approved:** complete free base game plus five paid one-time DLCs; no prices or store/release decisions made.
+
+**D27 — Approved by owner (19:04 MST):** all 300 character render prompts must request one modeling reference sheet with corner face portrait, full-body front, true side and back views and exact character name. Keep views matched in proportion, clothing, equipment and appearance. No new art generation authorized.
+
+**D28 — Approved by owner (19:05 MST):** every character reference sheet is a full painterly AAA game-character design, with modelable orthographic consistency, detailed materials and expressive portraits.

@@ -22,3 +22,5 @@ Naming validation: the complete full-name index has 300 distinct entries. Public
 ## Render-ready concept prompts
 
 [All 300 visual prompts grouped by release](render-prompts/README.md). Individual character briefs are the source; prompt text is a production aid, not a final art asset.
+
+**Required visual sheet format (owner instruction):** one image per character with exact name, face portrait in a corner, and front, side and back full-body views consistent in every detail. See the revised prompts.
