@@ -141,3 +141,7 @@ Drow houses contest the underground throne. Every drow has onyx-black skin, red 
 ## Additional rescue candidates — DLCs 6 and 7
 
 [25 dragon-region allies](roster/dlc6-additional.md) and [25 underground-region allies](roster/dlc7-additional.md) are mapped onto all 20 existing stages. No stage names, design, bosses or existing missions change. Place survivors in reusable authored cages, hideouts, alcoves and safe extraction points. [Encounter rarity rules](CHARACTER_RESCUE_AND_UNLOCKS.md#random-encounter-rarity) determine which feasible encounters are available in a seeded run.
+
+## Level-specific render kits
+
+[All 80 level art kits](environment-render-kits/README.md) assign a distinct material/ornament/lighting style, individual asset IDs, modular architecture, floors, furnishings, decoration, optional horror dressing, and 5 local chunk layout reference designs to each existing level. No level or boss names, missions or mechanics change. Catalog entries are needed concepts, not completed assets.

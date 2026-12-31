@@ -51,3 +51,4 @@ Initial candidate master sizes 1024 or 2048 pixels for reusable base materials; 
 
 All textures are **needed** unless an approved existing asset is identified. Use original or licensed sources, retain license and provenance. Free assets do not imply open redistribution; check source terms. Do not upload private source material into a public repository before confirming authorization. Do not generate or replace imagery without owner approval. This is a detailed production list for George's rendering/art workflow and future individual asset sourcing.
 
+For stage-specific palette, material, floor, inlay and surface overlay designs, see the MAT and HOR categories of [all 80 environment render kits](environment-render-kits/README.md). Keep visual ID on the render-sheet margin, not baked into actual texture. Corpse models and other horror props are distinct from texture overlays.

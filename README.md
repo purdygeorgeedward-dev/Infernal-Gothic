@@ -41,3 +41,4 @@ Further graphics will use owner-approved character and level concepts. The suppl
 
 An original Purdy Design project. **Move. Survive. Become the nightmare.**
 
+The [level-specific art and environment kit catalog](docs/environment-render-kits/README.md) groups architecture, materials, furnishings, ornamental objects and modular chunk concept designs by each of the 80 proposed levels.

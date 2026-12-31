@@ -49,3 +49,7 @@ Public sharing, marketplace or online level downloads are not in the current sco
 ## Rescue encounter markers
 
 Author/place captive or stranded survivor markers, optional prerequisite locations, and extraction markers. Validate that both the target and extraction are reachable by ordinary gameplay movement, including generated chunk connections. Seeded preview must preserve encounter identity and avoid duplicate captives. See [Character collection, rescue and direct unlocks](CHARACTER_RESCUE_AND_UNLOCKS.md).
+
+## Stage-specific style and chunk references
+
+[The 80 labeled environment kits](environment-render-kits/README.md) contain five suggested CHK layout references per stage. Build each from separately approved reusable components and a consistent socket/footprint standard, then validate all legal opening masks, navigation, visibility, rescue markers and extraction routes. The engine chooses and composes compatible authored chunks on the fly, rather than streaming one enormous monolithic map. CHK concept images are not directly playable assets or replacement stage layouts.

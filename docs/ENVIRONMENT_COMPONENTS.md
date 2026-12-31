@@ -69,3 +69,6 @@ Priority: P0 foundational library kit; P1 next gothic/crypt expansion; P2 other 
 - Catalog state: needed → source candidate → license checked → owner art approval → import → technical review → phone performance → accepted. An item is not complete because a download exists.
 - Prioritize useful variations via shared materials and decal layers, not hundreds of unique meshes. Reuse asset IDs for variants where appropriate.
 
+## Per-stage production labels
+
+The [environment render kits](environment-render-kits/README.md) provide the artistic expression of these common geometry families across all 80 existing level concepts. Stable kit/object IDs identify source sheets and runtime assets; optional separate horror dressing applies only to appropriate levels. Reuse compatible connector geometry without reusing mismatched visible ornament. Use the common technical requirements above for each kit, not an arbitrary dimension from a render.

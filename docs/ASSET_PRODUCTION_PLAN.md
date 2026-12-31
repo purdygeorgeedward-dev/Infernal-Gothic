@@ -26,3 +26,7 @@ See [80 level concepts](LEVEL_CATALOG.md), [VFX and audio catalog](VFX_AND_AUDIO
 ## Character geometry and shading · December 30, 2026
 
 Player characters receive the highest per-model polygon budgets. Preserve silhouettes, joint deformation and prominent costume shapes in geometry. Bake fine relief such as embroidery, engraved armor and leather grain into tangent-space normal maps. Check readability and shimmer at gameplay distance in both orientations. Set numerical budgets after measuring representative scenes on Galaxy A26.
+
+## Environment art queue
+
+Use the [labeled, level-specific render kits](environment-render-kits/README.md), not unordered sheets of generic objects. Select a style reference and a representative floor/door/pillar/prop first, then render individual matching objects with their exact kit/asset IDs. Model appropriate licensed free base geometry with owner-approved customization, build signature props from scratch where needed, and optionally refine illustration-to-3D conversions in ZBrush, Mudbox or 3ds Max before retopology, UVs, baking and Godot import. Check licenses and approve each production sample. No service purchase or bulk generation authorized.
