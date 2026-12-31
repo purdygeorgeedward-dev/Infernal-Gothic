@@ -21,6 +21,8 @@ Orla, Sen and Velith each send one offer to the fountain. Display their portrait
 
 ## The Last Lantern
 
+No dragonborn appear in the tavern, including rotating guests. Tovin remains a coachman at the North Gate, outside the tavern.
+
 | Station | Regular | Interaction |
 |---|---|---|
 | Brass bar, left | Bess, the innkeeper, with rolled sleeves and a ring of numbered chair tags | Find an open party by pace and destination or ask which regular has news. |
@@ -35,7 +37,7 @@ Seat one musician on the right-hand stage and one guest by the hearth per visit.
 | Visitor | Scene |
 |---|---|
 | Riva Flint, human fiddler | Plays a tune with a missing final bar. Garran supplies the rhythm if the palace has been visited. |
-| Oth, dragonborn bass singer | Sings the names of lost roads. The coachman recognizes one as an old destination. |
+| Oth, human bass singer | Sings the names of lost roads. The coachman recognizes one as an old destination. |
 | Kit Vale, apprentice locksmith | Brings a lock with no keyhole. Velith can identify its maker. |
 | Maera, retired stage magician | Offers to reveal how a stolen bell disappeared. Imri has the receipt for her trick. |
 

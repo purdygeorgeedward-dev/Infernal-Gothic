@@ -5,7 +5,7 @@
 
 The Last Lantern is the emotional opposite of the damned battlefields: a beautiful, welcoming medieval-fantasy inn where survivors can breathe, share stories, eat, hear music, plan expeditions, and meet friends. Its people are the reward for coming home. The world still has the richness of Infernal Gothic's painterly AAA fantasy art direction, but the palette is amber, honey, warm burgundy, walnut, cream, forest green and copper instead of infernal red and cold black. Sunken hearth seating, mellow lanterns, carved oak, embroidered fabrics and the glow of polished brass provide the visual language.
 
-All eight names, roles and key props are taken from the existing [noncombat cast](VESPER_SQUARE_NPCS.md). The new appearance details are proposed art direction for George's review. They do not replace any existing hero, art or lore. These are ordinary residents and visitors, not unlockable fighting classes. No combat poses, threatening gestures, blood, sinister grimaces, excessive armor, infernal glow, or ubiquitous black cloaks. Maintain variety in ancestry, age, hair, face, physique, silhouette, materials and clothing. Everyone should look like they belong in the same town, not like eight recolors of one face.
+All eight names, roles and key props are taken from the existing [noncombat cast](VESPER_SQUARE_NPCS.md). The new appearance details are proposed art direction for George's review. They do not replace any existing hero, art or lore. These are ordinary residents and visitors, not unlockable fighting classes. No dragonborn in the tavern. No combat poses, threatening gestures, blood, sinister grimaces, excessive armor, infernal glow, or ubiquitous black cloaks. Maintain variety in ancestry, age, hair, face, physique, silhouette, materials and clothing. Everyone should look like they belong in the same town, not like eight recolors of one face.
 
 ## Render requirements
 - One independent landscape character design sheet per character, preferably 3:2; render at highest practical resolution.
@@ -25,7 +25,7 @@ All eight names, roles and key props are taken from the existing [noncombat cast
 | LL-03 | Nella Quick | Long table; halfling server | Auburn curls, chalkboard, apron |
 | LL-04 | Yune | Gallery landing; quiet elf | Silver-green tailoring, velvet speaking trumpet |
 | LL-05 | Riva Flint | Stage; human fiddler | Indigo-and-marigold costume, wooden fiddle |
-| LL-06 | Oth | Stage; dragonborn bass singer | Deep umber scales, crimson and brass vest |
+| LL-06 | Oth | Stage; human bass singer | Broad barrel chest, magnificent beard, crimson and brass vest |
 | LL-07 | Kit Vale | Hearth; locksmith apprentice | Copper spectacles, keyhole-less lock |
 | LL-08 | Maera | Hearth; retired stage magician | Silver bob, embroidered plum velvet, playing cards |
 
@@ -45,7 +45,7 @@ Render LL-01 through LL-04 first to establish permanent staff, then LL-05 throug
 
 ### LL-02 — Garran Holt
 
-**File:** `last-lantern-ll-02-garran-holt.png`  
+**Filename:** `last-lantern-ll-02-garran-holt.png`  
 **Role and identity:** Human man; late sixties; former palace guard; quietly dependable storyteller. One cloudy eye and empty key belt as established.
 
 **Copy-ready prompt:**
@@ -90,13 +90,13 @@ Render LL-01 through LL-04 first to establish permanent staff, then LL-05 throug
 ### LL-06 — Oth
 
 **File:** `last-lantern-ll-06-oth.png`  
-**Role and identity:** Dragonborn man; mature adult; broad and imposing but gentle. A deep-voiced singer of lost roads.
+**Role and identity:** Human man; mature adult; broad and imposing but gentle. A deep-voiced singer of lost roads.
 
 **Copy-ready prompt:**
 
-> Full painterly AAA fantasy game character design sheet for Infernal Gothic, The Last Lantern tavern. Landscape 3:2, neutral warm gray parchment background, gentle warm amber studio lighting, richly painted realistic materials and detailed tailoring. Exact name at top; upper-left inset face portrait plus three matched uncropped full-body orthographic FRONT, SIDE and BACK turnarounds, boots and accessories visible. Same face, clothing, proportions and prop placement across views, relaxed neutral pose with hands clearly visible. No combat pose, gore, ominous effects, threatening expression, ornate sheet borders, extraneous text, watermark or extra characters. Exact title: **Oth**. A mature anthropomorphic dragonborn gentleman, around 1.95 meters tall, broad barrel chest, deep umber and burnished copper scales, rounded elongated draconic muzzle, amber eyes, softly swept-back blunt horns, several small pale scale patches across the nose and neck. A genuinely jovial expression, wide friendly eyes and a restrained open-mouth smile; large hands with short naturally rounded claws. A dark wine-red sleeveless velvet waistcoat with tasteful gold-thread botanical trim over a roomy ecru linen shirt, loosened collar, wide camel-brown sash, dark brown tailored breeches and custom open-toed leather dragonborn footwear fitted to his feet. His long heavy scaled tail curves gently down behind him and is visible in side and back views, clothing cut naturally to accommodate its base. Small carved wooden songbook tucked under his arm, nothing weaponlike. He looks like a magnificent bass singer whose voice fills the room, never a hostile monster. Copper, wine, walnut and parchment colors.
+> Full painterly AAA fantasy game character design sheet for Infernal Gothic, The Last Lantern tavern. Landscape 3:2, neutral warm gray parchment background, gentle warm amber studio lighting, richly painted realistic materials and detailed tailoring. Exact name at top; upper-left inset face portrait plus three matched uncropped full-body orthographic FRONT, SIDE and BACK turnarounds, boots and accessories visible. Same face, clothing, proportions and prop placement across views, relaxed neutral pose with hands clearly visible. No combat pose, gore, ominous effects, threatening expression, ornate sheet borders, extraneous text, watermark or extra characters. Exact title: **Oth**. A tall, broad-shouldered human gentleman in his mid-fifties, around 1.95 meters tall, with a generous barrel chest, warm ruddy fair skin, bold dark eyebrows, deep-set amber-brown eyes, a broad nose and a magnificent thick auburn beard streaked with silver. His shoulder-length auburn hair is tied back with a narrow leather cord. His open, hearty smile and easy stance suggest a beloved singer and a natural entertainer. A dark wine-red sleeveless velvet waistcoat with tasteful gold-thread botanical trim over a roomy ecru linen shirt, loosened collar, wide camel-brown sash, dark brown tailored breeches and handsome well-worn chestnut leather boots. A small leather-bound songbook with wooden covers is tucked under his arm; his large expressive hands and rounded silhouette convey warmth, not combat. He looks like a magnificent bass singer whose voice fills the room. Human anatomy throughout, without horns, scales, tail, wings or reptilian features. Copper, wine, walnut and parchment colors.
 
-**Gameplay animation and prop notes:** Sings with one palm open, bows courteously to the applause, drinks from a suitably large mug. Preserve correct tail attachment, horns and scale colors across the turnaround.
+**Gameplay animation and prop notes:** Sings with one palm open, bows courteously to the applause, drinks from a suitably large mug. Preserve the beard shape, waistcoat embroidery, and songbook across the turnaround.
 
 ### LL-07 — Kit Vale
 
