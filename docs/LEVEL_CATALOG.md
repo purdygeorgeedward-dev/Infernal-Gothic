@@ -1,5 +1,7 @@
 # Level catalog — 80 proposed environments
 
+**Monster and boss art reference:** [Master Bestiary](MASTER_BESTIARY.md) · [Complete render queue](MASTER_BESTIARY_RENDER_QUEUE.csv).
+
 **Owner request:** dramatic titles, distinctive style and elaborate settings, infinite procedural composition from premade authored chunks, final bosses, optional special missions in selected levels. Every level works in portrait or landscape with the same movement-only gameplay. This is a candidate catalog, not a commitment to an exact launch level count. Base game 50 characters; DLCs 1–5 have 50 each; DLCs 6–7 have 75 each. Level counts, lengths, rewards, exact boss mechanics and mission requirements require playtesting and owner approval.
 
 The atmosphere of every stage must differ through texture palette, props, architecture, creature families, lighting, music, ambience and effects. Reuse modular connectors and construction standards, not the same bland view. Open-ended redundant map geometry should never replace thoughtfully composed spaces and dramatic landmarks. Bosses appear at the level's designed end; each final boss has a distinctive readable silhouette, major attacks, anticipation and escalation, not a giant HP sponge. Exact titles and bosses are proposals.
