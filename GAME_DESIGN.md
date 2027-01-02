@@ -2,6 +2,8 @@
 
 > **Additional owner-approved requirements:** 50 base-game characters, five DLCs of 50 and two DLCs of 75 (see the [450-character roster bible](docs/CHARACTER_ROSTER_BIBLE.md)); dramatic varied [level concepts](docs/LEVEL_CATALOG.md), bosses at every level end, selected missions and automatic [companions](docs/BOSSES_MISSIONS_COMPANIONS.md). Extensive [alpha VFX and original audio](docs/VFX_AND_AUDIO.md). No extra continuous combat input.
 
+> **Owner update (January 1, 2027):** Tighten the bestiary to a compact, visually distinct roster with named antagonists, reusable faction enemies and a mobile-conscious asset budget. See [Master Bestiary](docs/MASTER_BESTIARY.md) for the 60-design plan and [80 stage encounters](docs/BESTIARY_STAGE_ENCOUNTERS.csv). Existing artwork is evaluated before new rendering. Each level retains a designed final confrontation; no new gameplay inputs.
+
 > **Owner update (December 29):** [The ten improvement requirements](docs/IMPROVEMENTS.md), [mandatory rules](AGENTS.md), [built-in modular level designer](docs/LEVEL_EDITOR.md), [real Tarot](docs/TAROT.md), and [design decisions](docs/DECISIONS.md) supplement and take precedence over older provisional choices. Android first; Linux second. Keep characters small at gameplay camera distance. Original music and voiceovers are intended.
 
 **Version:** 1.0 design baseline · December 29, 2026  

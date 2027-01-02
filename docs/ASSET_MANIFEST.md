@@ -14,7 +14,7 @@ No new production art has been generated for this package. Do not infer that mis
 - The owner confirms the Tarot deck already exists; inventory the actual approved gold-on-black Major/Minor Arcana and ornate back rather than commission or invent replacements. Preserve each traditional card identity, layout and original art.
 - Exact Messoth font from Wesnoth Mobile with licensing/credits.
 - Character concept art and roster approvals, rigged hero models/animation sets.
-- Monster concept references, small-creature sprite atlases and larger creature models.
+- Monster and villain references, small-creature sprite atlases and larger creature models: reconcile existing art against the 60 IDs in [compact bestiary](MASTER_BESTIARY.md). Record filename, legacy title/ID, candidate ID, selected/alternate/rejected/unmatched, and approval. Only selected approved production assets enter runtime exports. Keep alternates and source artwork separate; track base versus optional pack dependencies and actual compressed sizes.
 - Original approved level theme concept art, authored chunk kits, collision/nav/occluder maps.
 - Skeletal hand model and reveal animation.
 - Weapon/art item icons, magic effects, sprites and materials.

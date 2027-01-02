@@ -28,6 +28,10 @@ This is the implementation blueprint, not existing game code. The owner has chos
 
 Investigated [Survivors Starter Kit](https://store.godotengine.org/asset/rewar/survivors-starter-kit/) (MIT; Godot 4.4.1/.NET; 3D automatic spells and progression; performance caveats in author documentation) and [HordeSurvival 3D](https://github.com/mohsen-niksirat/Horde_Survival_3D_Godot) (MIT code; current [project configuration](https://github.com/mohsen-niksirat/Horde_Survival_3D_Godot/blob/main/project.godot) pins 4.7 and the project includes manual abilities, camera controls and dash). Neither is a verified Godot 4.5 drop-in that meets the core design. Starting clean avoids deleting incompatible gameplay and network architecture. Reuse useful *patterns* and separately audited licensed assets where appropriate.
 
+### Enemy definitions and asset reuse
+
+Use shared enemy asset IDs from the [compact bestiary](docs/MASTER_BESTIARY.md), separate from stage encounter IDs. The 60-design plan has 27 base assets and 33 optional DLC designs. Encounter definitions reference shared models, sprite atlases, materials, animation sets and effect resources; champion phases and villain retreats are authored data, not cloned models. Optional packs may reference base resources and their own resources only. Verify export/import dependency closure, compressed base download size, installed size and dense-wave memory/frame time on Android before expanding the asset set. Production reference sheets and unused variations are not runtime resources.
+
 ## 2. Proposed source tree
 
 ```text

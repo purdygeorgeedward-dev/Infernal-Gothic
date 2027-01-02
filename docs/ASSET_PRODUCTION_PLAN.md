@@ -9,8 +9,12 @@ This project needs numerous original characters and environmental assets. Do not
 5. **Tarot and interface:** actual deck already supplied; inventory exact 78 faces and back, use original art. Rig/animate skeletal hand ritual; grant real bonuses. Approve icons from ICON_CATALOG.md.
 6. **Audio system:** approved original gothic music, ambient loops, action feedback, item reveal, character voices and sparse narration. Do not narrate reports every few seconds. Compose or source only original/appropriately licensed music. Distinct cue profiles for menu, exploration/combat, rising pressure, boss and results; ensure voice/chat intelligibility and independent levels.
 7. **Roster scale:** owner requested 450 individual unlockable character concepts: 50 in the base game, five DLCs of 50 and two DLCs of 75. Work from [CHARACTER_ROSTER_BIBLE.md](CHARACTER_ROSTER_BIBLE.md), select a small initial approved gameplay-representative batch, and render these in coherent batches grouped by visual family. Validate model and concept likeness, small-scale silhouette, weapon, animation, portrait and voice before expanding. No uniform recolors advertised as unique designs.
-8. **Additional monsters and themes:** new monsters, automatic powers, magic items and environment kits based on approved concepts. Maintain component standards and license records.
+8. **Additional monsters and themes:** follow the [compact bestiary](MASTER_BESTIARY.md): review existing images, approve one reference per shared enemy design, and render only an actual approved gap. Prioritize the 27 base designs; each DLC adds just four or five, and 80 stage climaxes share these assets. Develop automatic powers, magic items and environment kits from approved concepts. Maintain component standards and license records.
 9. **Linux:** after Android gameplay and content validation, use same data/art with tested desktop directional input and responsive layouts; no different gameplay design.
+
+## Mobile enemy asset budget
+
+The current bestiary design cap is 60 total candidates, of which only 27 belong to the base. Do not include concept sheets, unused alternates, high-resolution source artwork, or optional DLC models/textures in the base export. Use shared rigs/animations, atlases, compressed textures and material/effect variants; keep runtime asset references separate from stage encounter definitions. Review platform import/export dependency closure for each optional pack. Measure actual download and installation size, Android memory and dense-wave frame time before approval; no arbitrary byte estimate or guaranteed savings.
 
 ## Sourcing standard
 

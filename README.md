@@ -30,7 +30,7 @@ Further graphics will use owner-approved character and level concepts. The suppl
 
 ## Explore the design
 
-- **[Master Bestiary](docs/MASTER_BESTIARY.md)** · [Creature rendering queue (CSV)](docs/MASTER_BESTIARY_RENDER_QUEUE.csv) — 152 native monster families and 80 final bosses, organized by level.
+- **[Master Bestiary](docs/MASTER_BESTIARY.md)** · [Creature rendering queue (CSV)](docs/MASTER_BESTIARY_RENDER_QUEUE.csv) — 36 distinct regular enemy families, 16 named villains and 8 major monster bosses; [80 stage encounters](docs/BESTIARY_STAGE_ENCOUNTERS.csv) reuse those assets.
 
 - [Game design](GAME_DESIGN.md) · [Why Vampire Survivors works](docs/WHY_VAMPIRE_SURVIVORS_WORKS.md) · [Ten improvements](docs/IMPROVEMENTS.md)
 - [450-character roster](docs/CHARACTER_ROSTER_BIBLE.md) · [Render prompts](docs/render-prompts/README.md) · [80 proposed levels](docs/LEVEL_CATALOG.md) · [Bosses, missions and companions](docs/BOSSES_MISSIONS_COMPANIONS.md) · [Character rescue and collection](docs/CHARACTER_RESCUE_AND_UNLOCKS.md)

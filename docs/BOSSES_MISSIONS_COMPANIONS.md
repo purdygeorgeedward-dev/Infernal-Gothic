@@ -2,9 +2,9 @@
 
 ## End-of-level boss standard
 
-Every level culminates in a distinctive large monster or exceptionally powerful villain. The boss is a designed climax of the level, not an ordinary enemy inflated by HP. A dedicated boss definition references presentation, phase conditions, automatic attack patterns, movement behavior, spawn condition, transition effects, rewards and victory condition.
+Every level culminates in a distinctive substantial encounter with a major monster, named villain, or scripted family champion. The [compact bestiary](MASTER_BESTIARY.md) defines 60 shared asset candidates: 36 regular families, 16 named villains and 8 major monster bosses. The [stage encounter CSV](BESTIARY_STAGE_ENCOUNTERS.csv) defines a separate climax for each of the 80 proposed stages, using shared asset IDs instead of an obligatory bespoke model. A champion changes positioning/formation and attack phases, not merely HP. A dedicated encounter definition references shared presentation asset, phase conditions, automatic attack patterns, movement behavior, spawn condition, transition effects, rewards and victory condition.
 
-- Establish a unique silhouette at the pulled-back camera, recognizable theme and silhouette, dramatic entrance and original sound cues.
+- Establish a recognizable silhouette at the pulled-back camera for each distinct shared asset, a distinctive encounter theme, dramatic entrance and original sound cues. A returning villain must have a new encounter design and a clear narrative retreat, projection, or later final defeat. Preserve local victory conditions; no repetitive mandatory dialogue or extra combat controls.
 - Use attacks with clear anticipation and readable danger zones. Normal movement is sufficient to avoid them. Automatic weapons target naturally; never require manual aim, strike, dodge or combo input.
 - Design encounter phases that change positioning and pressure; match the environment. Maintain nearby threat visibility and camera framing in both orientations.
 - Enforce authoritative phase transitions, damage and defeat once. In co-op, every participant sees the same boss state. Balance for chosen party size without making extra input necessary.
